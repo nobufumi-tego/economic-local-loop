@@ -1,0 +1,5 @@
+# Codex CLI 設定
+# AGENTS.md をネイティブに読み込む。ここではサンドボックスとMCPの最小設定のみ。
+
+[sandbox]
+mode = "workspace-write"
