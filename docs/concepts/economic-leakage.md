@@ -23,6 +23,11 @@
 - `src/local_loop/lm3/leakage.py` の `analyze_leakage()` が、ラウンド別・カテゴリ別の
   漏れと域内調達率を算出する
 
+## 理論的背景
+漏れは開放経済の循環フロー図における「輸入」に対応する。詳細は
+[theoretical-background.md](theoretical-background.md) を参照。
+
 ## 関連
 - [local-multiplier.md](local-multiplier.md) — 循環の側から見た説明
+- [theoretical-background.md](theoretical-background.md) — 関連理論の地図
 - [../methods/plugging-the-leaks.md](../methods/plugging-the-leaks.md) — 漏れを塞ぐ実践手法

@@ -24,6 +24,11 @@
 - **LM3（Local Multiplier 3）**: 3巡分を簡易に測る実務指標 → [../methods/lm3-methodology.md](../methods/lm3-methodology.md)
 - **産業連関分析**: 産業間の取引表から乗数を厳密に推計 → [../methods/input-output-analysis.md](../methods/input-output-analysis.md)
 
+## 理論的背景
+地域内乗数はケインズ乗数理論の地域版にあたる。理論の全体像は
+[theoretical-background.md](theoretical-background.md) を参照。
+
 ## 関連
 - [economic-leakage.md](economic-leakage.md) — 循環を止める「漏れ」の側から見た説明
+- [theoretical-background.md](theoretical-background.md) — 関連理論の地図
 - [glossary.md](glossary.md) — 用語の定義
