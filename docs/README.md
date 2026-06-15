@@ -8,6 +8,7 @@
 - [local-multiplier.md](concepts/local-multiplier.md) — 地域内乗数効果とは何か
 - [economic-leakage.md](concepts/economic-leakage.md) — 漏れ（leakage）の仕組みと類型
 - [theoretical-background.md](concepts/theoretical-background.md) — 関連する経済理論の地図
+- [time-and-local-economy.md](concepts/time-and-local-economy.md) — 人の時間（労働・ケア・互酬）の循環
 - [glossary.md](concepts/glossary.md) — 用語集
 
 ### 手法（methods/）

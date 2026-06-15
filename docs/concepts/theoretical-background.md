@@ -59,6 +59,7 @@
 | アンカー機関の調達改革 | Community Wealth Building（Preston / Cleveland Model） | [../../ideas/001-local-supplier-db.md](../../ideas/001-local-supplier-db.md) |
 | 地域通貨 | 補完通貨論（Silvio Gesell, Bernard Lietaer） | [glossary.md](glossary.md) / 打ち手カタログ |
 | 地域金融の漏れ | 関係性金融・地域金融論 | economic-leakage の「金融」類型 |
+| 人の時間の循環 | 時間銀行（Cahn）・ふれあい切符・ケア経済 | [time-and-local-economy.md](time-and-local-economy.md) |
 | なぜ循環が地域を豊かにするか | 基盤経済論（Foundational Economy） | docs全体の背景 |
 
 ## 関連
